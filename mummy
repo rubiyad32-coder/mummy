@@ -1,0 +1,52 @@
+[28/01, 12:44am] Rubi: <!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+<h1>Welcome to My Website</h1>
+<p>This is the home page.</p>
+
+<a href="home.html">Home</a><br>
+<a href="about.html">About Me</a><br>
+<a href="contact.html">Contact Me</a>
+
+</body>
+</html>
+[28/01, 12:44am] Rubi: <!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+</head>
+<body>
+
+<h1>About Me</h1>
+<p>My name is Rubi kumari. I am a student.</p>
+
+<a href="home.html">Home</a><br>
+<a href="about.html">About</a><br>
+<a href="contact.html">Contact</a>
+
+</body>
+</html>
+[28/01, 12:44am] Rubi: <!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+</head>
+<body>
+
+<h1>Contact Details</h1>
+<p>Email: rubiyad32@gmail.com</p>
+<p>Phone: 9798929915</p>
+
+<a href="home.html">Home</a><br>
+<a href="about.html">About</a><br>
+<a href="contact.html">Contact</a>
+
+</body>
+</html>
+[28/01, 12:44 am] Rubi: <a href="home.html">Home</a><br>
+<a href="about.html">About Me</a><br>
+<a href="contact.html">Contact Me</a>
